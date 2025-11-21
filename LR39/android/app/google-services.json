@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "426846151813",
+    "project_id": "lr39ca",
+    "storage_bucket": "lr39ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:426846151813:android:6d39fa8e22b33ac05db5ec",
+        "android_client_info": {
+          "package_name": "com.example.lr39_ca"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUVdl6lyvi9xUlKlmsvytdRJqhsWWzcK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

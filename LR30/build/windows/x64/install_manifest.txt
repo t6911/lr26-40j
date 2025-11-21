@@ -1,0 +1,16 @@
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/icudtl.dat
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/flutter_windows.dll
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/share_plus_plugin.dll
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/url_launcher_windows_plugin.dll
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/assets/pizza1.jpg
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/assets/restaurant.jpg
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/assets%5Cpizza1.jpg
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/assets%5Crestaurant.jpg
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag

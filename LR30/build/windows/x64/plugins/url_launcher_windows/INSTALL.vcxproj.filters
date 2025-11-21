@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\AAA_My\Labi\LR30_CA\lr30_ca\build\windows\x64\CMakeFiles\81a963f27a2934a051fcdab23ed3b9fe\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{962DC35F-1E97-3A1C-B718-1C3B0489BDC3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

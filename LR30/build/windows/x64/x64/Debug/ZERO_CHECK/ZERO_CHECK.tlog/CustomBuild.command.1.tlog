@@ -1,0 +1,10 @@
+^D:\AAA_MY\LABI\LR30_CA\LR30_CA\BUILD\WINDOWS\X64\CMAKEFILES\CBBD0E985EA683D7BACFC6F7315F93D1\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/AAA_My/Labi/LR30_CA/lr30_ca/windows -BD:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/AAA_My/Labi/LR30_CA/lr30_ca/build/windows/x64/lr30_ca.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
